@@ -1,0 +1,8 @@
+# Normaliza los finales de linea: evita que Windows (CRLF) marque todos los archivos como modificados.
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.docx binary
+*.zip binary
+*.gz binary
+*.joblib binary

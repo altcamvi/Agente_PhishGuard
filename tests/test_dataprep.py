@@ -67,6 +67,15 @@ class TestAnonymize(unittest.TestCase):
         self.assertIn("[tel]", raw)
         self.assertIn("http://intranet.example.com/doc?id=7", self.rec["raw"])   # las URLs se conservan
 
+    def test_phone_followed_by_period_is_masked_but_ips_and_versions_are_not(self):
+        # Regresion (Hito 3): un telefono al final de una frase ("...4567.") quedaba sin enmascarar.
+        for src in ("Llame al 555-123-4567.", "Tel: +57 300 123 4567.", "Cel 3001234567."):
+            out = dp.Anonymizer(SALT).text(src)
+            self.assertIn("[TEL]", out, src)
+            self.assertNotRegex(out, r"\d{3}[\s.-]?\d{3}[\s.-]?\d{4}", src)
+        for keep in ("ip 192.168.100.200.5", "version 2.10.100.2000", "precio 1.234.567"):
+            self.assertEqual(dp.Anonymizer(SALT).text(keep), keep)
+
     def test_hash_is_deterministic_and_salt_dependent(self):
         b = dp.sanitize_message(RAW_ENRON, dp.Anonymizer(SALT))
         c = dp.sanitize_message(RAW_ENRON, dp.Anonymizer(b"otra-sal"))

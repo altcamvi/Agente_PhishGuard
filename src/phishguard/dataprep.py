@@ -55,8 +55,8 @@ NEUTRAL_POOL = 40
 
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
 PHONE_RES = (
-    re.compile(r"(?<![\w/.])(?:\+\d{1,3}[\s.-]?)?(?:\(\d{2,4}\)|\d{2,4})[\s.-]\d{3,4}[\s.-]\d{3,4}(?![\w/.])"),
-    re.compile(r"(?<![\w/.])\+?\d{10,13}(?![\w/.])"),
+    re.compile(r"(?<![\w/.])(?:\+\d{1,3}[\s.-]?)?(?:\(\d{2,4}\)|\d{2,4})[\s.-]\d{3,4}[\s.-]\d{3,4}(?![\w/]|\.\d)"),
+    re.compile(r"(?<![\w/.])\+?\d{10,13}(?![\w/]|\.\d)"),
 )
 
 _ES = set("de la que el en y los se del las por un para con una su al es lo como mas más pero sus le ya "
