@@ -101,7 +101,7 @@ if st.button("Ejecutar Análisis del Agente", type="primary"):
         if pred == 1:
           st.error("🚨 **ALERTA: Correo de Phishing Detectado**")
         else:
-          st.success("✅ **Correo Legítimo / Seguro**")
+          st.success("✅ **Correo Legítimo // Seguro**")
 
       with col2:
         st.metric(
