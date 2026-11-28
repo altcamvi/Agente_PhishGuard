@@ -1,0 +1,50 @@
+{
+  "B1_tfidf_logreg": {
+    "M6_source_gap": {
+      "by_group": {
+        "nigerian": 0.982706002034588
+      },
+      "gap_pp": null
+    },
+    "M6_url_gap": {
+      "by_group": {
+        "con_url": 0.9619047619047619,
+        "sin_url": 0.9851936218678815
+      },
+      "gap_pp": 2.33
+    },
+    "M7_ms_per_email": 0.316
+  },
+  "RandomForest": {
+    "M6_source_gap": {
+      "by_group": {
+        "nigerian": 1.0
+      },
+      "gap_pp": null
+    },
+    "M6_url_gap": {
+      "by_group": {
+        "con_url": 1.0,
+        "sin_url": 1.0
+      },
+      "gap_pp": 0.0
+    },
+    "M7_ms_per_email": 0.327
+  },
+  "GradientBoosting": {
+    "M6_source_gap": {
+      "by_group": {
+        "nigerian": 1.0
+      },
+      "gap_pp": null
+    },
+    "M6_url_gap": {
+      "by_group": {
+        "con_url": 1.0,
+        "sin_url": 1.0
+      },
+      "gap_pp": 0.0
+    },
+    "M7_ms_per_email": 0.138
+  }
+}

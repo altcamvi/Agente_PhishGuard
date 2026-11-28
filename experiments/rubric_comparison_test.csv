@@ -1,0 +1,4 @@
+model,cv5_f1_mean,cv5_f1_std,test_recall,test_precision,test_fpr,test_f1,test_auc,ms_per_email_M7
+B1_tfidf_logreg,0.9825,0.0015,0.9827,0.9938,0.0033,0.9882,0.9987,0.316
+RandomForest,0.9999,0.0002,1.0,1.0,0.0,1.0,1.0,0.327
+GradientBoosting,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.138

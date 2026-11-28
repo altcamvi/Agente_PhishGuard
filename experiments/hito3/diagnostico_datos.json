@@ -1,0 +1,255 @@
+{
+  "crudos": {
+    "spamassassin": {
+      "archivos": 3,
+      "bytes_total": 3720006,
+      "ejemplos_nombres": [
+        "20030228_easy_ham.tar.bz2",
+        "20030228_easy_ham_2.tar.bz2",
+        "20030228_hard_ham.tar.bz2"
+      ],
+      "extensiones": {
+        ".bz2": 3
+      },
+      "mensajes_leidos": 3000,
+      "pct_en_encabezado": {
+        "phishing": 0.0,
+        "sample": 0.0,
+        "nigeria": 0.4,
+        "cialis": 0.2,
+        "viagra": 0.0,
+        "million": 0.0,
+        "dear friend": 0.0,
+        "click here": 0.0,
+        "paypal": 0.0,
+        "bank": 0.2,
+        "password": 0.1,
+        "verify": 0.2
+      },
+      "pct_en_cuerpo": {
+        "phishing": 0.0,
+        "sample": 1.0,
+        "nigeria": 0.4,
+        "cialis": 0.5,
+        "viagra": 0.0,
+        "million": 3.2,
+        "dear friend": 0.0,
+        "click here": 0.0,
+        "paypal": 0.1,
+        "bank": 1.3,
+        "password": 0.8,
+        "verify": 0.8
+      },
+      "anios": {
+        "2002": 2999,
+        "2028": 1
+      }
+    },
+    "enron": {
+      "archivos": 1,
+      "bytes_total": 443254787,
+      "ejemplos_nombres": [
+        "enron_mail_20150507.tar.gz"
+      ],
+      "extensiones": {
+        ".gz": 1
+      },
+      "mensajes_leidos": 3000,
+      "pct_en_encabezado": {
+        "phishing": 0.0,
+        "sample": 0.0,
+        "nigeria": 0.0,
+        "cialis": 0.0,
+        "viagra": 0.0,
+        "million": 0.0,
+        "dear friend": 0.0,
+        "click here": 0.0,
+        "paypal": 0.0,
+        "bank": 0.0,
+        "password": 0.0,
+        "verify": 0.0
+      },
+      "pct_en_cuerpo": {
+        "phishing": 0.0,
+        "sample": 0.2,
+        "nigeria": 0.1,
+        "cialis": 0.2,
+        "viagra": 0.0,
+        "million": 0.9,
+        "dear friend": 0.0,
+        "click here": 2.2,
+        "paypal": 0.0,
+        "bank": 1.2,
+        "password": 0.7,
+        "verify": 1.6
+      },
+      "anios": {
+        "2001": 2996,
+        "2002": 4
+      }
+    },
+    "nazario": {
+      "archivos": 14,
+      "bytes_total": 119779233,
+      "ejemplos_nombres": [
+        "phishing-2015",
+        "phishing-2016",
+        "phishing-2017",
+        "phishing-2018",
+        "phishing-2019",
+        "phishing-2020",
+        "phishing-2021",
+        "phishing-2022"
+      ],
+      "extensiones": {
+        "(sin extension)": 11,
+        ".mbox": 3
+      },
+      "mensajes_leidos": 3000,
+      "pct_en_encabezado": {
+        "phishing": 0.2,
+        "sample": 0.1,
+        "nigeria": 0.0,
+        "cialis": 0.0,
+        "viagra": 0.0,
+        "million": 0.0,
+        "dear friend": 0.0,
+        "click here": 0.0,
+        "paypal": 3.6,
+        "bank": 4.7,
+        "password": 4.7,
+        "verify": 3.4
+      },
+      "pct_en_cuerpo": {
+        "phishing": 2.5,
+        "sample": 0.3,
+        "nigeria": 0.1,
+        "cialis": 0.3,
+        "viagra": 0.0,
+        "million": 0.6,
+        "dear friend": 0.0,
+        "click here": 15.6,
+        "paypal": 4.7,
+        "bank": 12.6,
+        "password": 11.9,
+        "verify": 15.5
+      },
+      "anios": {
+        "2015": 305,
+        "2016": 496,
+        "2017": 321,
+        "2018": 287,
+        "2019": 242,
+        "2020": 157,
+        "2021": 101,
+        "2022": 248,
+        "2023": 361,
+        "2024": 388,
+        "2025": 18,
+        "2030": 1,
+        "sin_fecha": 75
+      }
+    },
+    "nigerian": {
+      "archivos": 6973,
+      "bytes_total": 12007368,
+      "ejemplos_nombres": [
+        "msg_00000.txt",
+        "msg_00001.txt",
+        "msg_00002.txt",
+        "msg_00003.txt",
+        "msg_00004.txt",
+        "msg_00005.txt",
+        "msg_00006.txt",
+        "msg_00007.txt"
+      ],
+      "extensiones": {
+        ".txt": 6973
+      },
+      "mensajes_leidos": 3000,
+      "pct_en_encabezado": {
+        "phishing": 100.0,
+        "sample": 100.0,
+        "nigeria": 0.0,
+        "cialis": 0.0,
+        "viagra": 0.0,
+        "million": 0.0,
+        "dear friend": 0.0,
+        "click here": 0.0,
+        "paypal": 0.0,
+        "bank": 0.0,
+        "password": 0.0,
+        "verify": 0.0
+      },
+      "pct_en_cuerpo": {
+        "phishing": 0.0,
+        "sample": 1.6,
+        "nigeria": 1.1,
+        "cialis": 4.0,
+        "viagra": 4.9,
+        "million": 12.2,
+        "dear friend": 1.0,
+        "click here": 16.6,
+        "paypal": 0.3,
+        "bank": 8.4,
+        "password": 1.1,
+        "verify": 1.4
+      },
+      "anios": {
+        "sin_fecha": 3000
+      }
+    }
+  },
+  "procesados": {
+    "emails.jsonl.gz": {
+      "total": 19123,
+      "por_fuente_clase": {
+        "enron|0": 8000,
+        "nigerian|1": 6973,
+        "spamassassin|0": 4150
+      },
+      "pct_con_palabra_vigilada": {
+        "enron|0": {
+          "phishing": 0.0,
+          "sample": 0.6
+        },
+        "nigerian|1": {
+          "phishing": 100.0,
+          "sample": 100.0
+        },
+        "spamassassin|0": {
+          "phishing": 0.0,
+          "sample": 1.2
+        }
+      }
+    },
+    "emails_dedup.jsonl.gz": {
+      "total": 18564,
+      "por_fuente_clase": {
+        "enron|0": 7894,
+        "nigerian|1": 6553,
+        "spamassassin|0": 4117
+      },
+      "pct_con_palabra_vigilada": {
+        "enron|0": {
+          "phishing": 0.0,
+          "sample": 0.6
+        },
+        "nigerian|1": {
+          "phishing": 100.0,
+          "sample": 100.0
+        },
+        "spamassassin|0": {
+          "phishing": 0.0,
+          "sample": 1.2
+        }
+      }
+    }
+  },
+  "alertas": [
+    "emails.jsonl.gz: NO hay correos de nazario",
+    "emails.jsonl.gz: nigerian|1 contiene palabras vigiladas en >50% de sus correos: {'phishing': 100.0, 'sample': 100.0}",
+    "emails_dedup.jsonl.gz: NO hay correos de nazario",
+    "emails_dedup.jsonl.gz: nigerian|1 contiene palabras vigiladas en >50% de sus correos: {'phishing': 100.0, 'sample': 100.0}"
+  ]
+}
